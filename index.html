@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ashley Gordon is a quality assurance and customer support professional with experience in data accuracy, technical troubleshooting, SQL, and workflow improvement.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Ashley Gordon | QA, Support &amp; Data-Focused Professional</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            executive: '#0f172a',
+            ink: '#172033',
+            accent: '#315fba',
+            paper: '#f8fafc',
+            mist: '#e2e8f0'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --executive: #0f172a;
+      --accent: #315fba;
+      --paper: #f8fafc;
+      --ink: #172033;
+      --line: #e2e8f0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      letter-spacing: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    section {
+      scroll-margin-top: 88px;
+    }
+
+    .hero-image {
+      background-image:
+        linear-gradient(90deg, rgba(15, 23, 42, 0.94) 0%, rgba(15, 23, 42, 0.82) 46%, rgba(15, 23, 42, 0.56) 100%),
+        url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80');
+      background-position: center;
+      background-size: cover;
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+    }
+
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .timeline-line::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 16px;
+      bottom: 0;
+      width: 1px;
+      background: var(--line);
+    }
+
+    .shadow-header {
+      box-shadow: 0 1px 0 rgba(15, 23, 42, 0.08);
+    }
+  </style>
+</head>
+
+<body class="font-sans antialiased">
+  <header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Primary navigation">
+      <a href="#top" class="group inline-flex items-center gap-3">
+        <span class="flex h-9 w-9 items-center justify-center rounded bg-executive text-sm font-bold text-white">AG</span>
+        <span class="text-sm font-semibold uppercase text-executive">Ashley Gordon</span>
+      </a>
+
+      <div class="hidden items-center gap-8 md:flex">
+        <a class="nav-link relative text-sm font-medium text-slate-600 transition after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-accent after:transition-all hover:text-executive" href="#about">About</a>
+        <a class="nav-link relative text-sm font-medium text-slate-600 transition after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-accent after:transition-all hover:text-executive" href="#portfolio">Portfolio</a>
+        <a class="nav-link relative text-sm font-medium text-slate-600 transition after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-accent after:transition-all hover:text-executive" href="#experience">Experience</a>
+        <a class="nav-link relative text-sm font-medium text-slate-600 transition after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-0 after:bg-accent after:transition-all hover:text-executive" href="#contact">Contact</a>
+      </div>
+
+      <a href="mailto:codehabits@proton.me" class="hidden rounded border border-accent bg-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#284f9b] md:inline-flex">
+        Contact Me
+      </a>
+
+      <button id="menu-button" class="inline-flex h-10 w-10 items-center justify-center rounded border border-slate-200 text-executive md:hidden" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation">
+        <svg id="menu-open-icon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg id="menu-close-icon" xmlns="http://www.w3.org/2000/svg" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-5 pb-5 md:hidden">
+      <div class="mx-auto flex max-w-7xl flex-col gap-1 pt-3">
+        <a class="mobile-nav-link rounded px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50" href="#about">About</a>
+        <a class="mobile-nav-link rounded px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50" href="#portfolio">Portfolio</a>
+        <a class="mobile-nav-link rounded px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50" href="#experience">Experience</a>
+        <a class="mobile-nav-link rounded px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-image min-h-[68vh] text-white md:min-h-[74vh]">
+      <div class="mx-auto flex max-w-7xl flex-col justify-center px-5 py-12 md:py-20 lg:px-8 lg:py-24">
+        <div class="max-w-4xl">
+          <p class="mb-5 inline-flex rounded border border-white/25 bg-white/10 px-3 py-2 text-xs font-semibold uppercase text-slate-100">
+            Quality Assurance | Technical Support | Data Accuracy
+          </p>
+          <h1 class="max-w-4xl text-3xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+            Ashley Gordon | Quality Assurance &amp; Support Professional
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-200">
+            Detail-oriented quality assurance and customer support professional with experience in technical troubleshooting, workflow improvement, and data accuracy. Background in Sociology with hands-on experience using SQL, Excel, and QA processes to support efficient and reliable operations.
+          </p>
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a href="#portfolio" class="inline-flex items-center justify-center rounded bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#284f9b]">
+              View Projects
+              <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center rounded border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/15">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <dl class="mt-14 hidden max-w-4xl gap-4 md:grid md:grid-cols-3">
+          <div class="border-l border-white/25 pl-4">
+            <dt class="text-2xl font-bold">5+ yrs</dt>
+            <dd class="mt-1 text-sm text-slate-300">Experience across support, QA, and remote operations</dd>
+          </div>
+          <div class="border-l border-white/25 pl-4">
+            <dt class="text-2xl font-bold">95%</dt>
+            <dd class="mt-1 text-sm text-slate-300">Customer satisfaction in technical support</dd>
+          </div>
+          <div class="border-l border-white/25 pl-4">
+            <dt class="text-2xl font-bold">SQL</dt>
+            <dd class="mt-1 text-sm text-slate-300">Hands-on data review and workflow analysis skills</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="about" class="bg-white py-20 lg:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase text-accent">About</p>
+          <h2 class="mt-4 max-w-3xl text-3xl font-bold leading-tight text-executive sm:text-4xl">
+            A research-driven approach to support, QA, and data accuracy.
+          </h2>
+          <div class="mt-7 space-y-5 text-base leading-8 text-slate-700">
+            <p>
+              Ashley Gordon is a quality assurance and customer support professional with over five years of experience working in fast-paced remote environments. Her work has focused on technical troubleshooting, quality review, workflow improvement, and maintaining high standards of accuracy across customer-facing operations.
+            </p>
+            <p>
+              With a Bachelor's degree in Sociology from Florida State University, Ashley developed a strong foundation in research, communication, and pattern analysis. That background continues to shape her approach to quality assurance and operational problem solving.
+            </p>
+            <p>
+              Alongside experience in customer support and QA, Ashley has developed technical skills in SQL, Excel, HTML, and CSS. She is especially interested in how data and process improvement can support better customer experiences, stronger workflows, and more consistent results.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-8">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"
+            alt="A refined professional workspace with desks and architectural lines"
+            class="aspect-[4/3] w-full rounded-lg object-cover shadow-sm"
+          >
+
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div class="border-t border-mist pt-5">
+              <p class="text-sm font-bold uppercase text-executive">Tech / Data Path</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Experience with SQL, Excel, data review, and QA processes focused on accuracy and consistency.
+              </p>
+            </div>
+            <div class="border-t border-mist pt-5">
+              <p class="text-sm font-bold uppercase text-executive">Ops / Client Success Path</p>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Strong communication skills with experience in technical support, escalation handling, and customer-focused problem solving.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="bg-paper py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase text-accent">Evidence</p>
+          <h2 class="mt-4 text-3xl font-bold leading-tight text-executive sm:text-4xl">
+            Projects focused on quality, data accuracy, and process improvement.
+          </h2>
+          <p class="mt-5 text-base leading-8 text-slate-700">
+            These projects highlight technical troubleshooting, quality assurance, workflow analysis, and data-focused problem solving using tools like SQL, Excel, and documentation review.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="overflow-hidden rounded-lg border border-mist bg-white shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Analytics dashboard displayed on a monitor"
+              class="h-48 w-full object-cover"
+            >
+            <div class="p-6">
+              <p class="text-xs font-bold uppercase text-accent">SQL Data Review</p>
+              <h3 class="mt-3 text-lg font-bold text-executive">SQL Data Review Project</h3>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Used SQL queries to review structured datasets, identify inconsistencies, and check for missing or duplicate information.
+              </p>
+              <dl class="mt-5 space-y-3 text-sm">
+                <div>
+                  <dt class="font-semibold text-executive">Tools</dt>
+                  <dd class="text-slate-600">SQL, Excel, validation checks</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-executive">Outcome</dt>
+                  <dd class="text-slate-600">Flagged records that needed cleanup or follow-up and supported more consistent data review.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-lg border border-mist bg-white shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1748439435495-722cc1728b7e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Analyst workstation with charts displayed across multiple screens"
+              class="h-48 w-full object-cover"
+            >
+            <div class="p-6">
+              <p class="text-xs font-bold uppercase text-accent">Workflow &amp; QA Review</p>
+              <h3 class="mt-3 text-lg font-bold text-executive">Workflow &amp; QA Review</h3>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Reviewed recurring workflow issues and identified areas where clearer documentation and review processes could improve consistency.
+              </p>
+              <dl class="mt-5 space-y-3 text-sm">
+                <div>
+                  <dt class="font-semibold text-executive">Tools</dt>
+                  <dd class="text-slate-600">QA rubrics, documentation review, process notes</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-executive">Outcome</dt>
+                  <dd class="text-slate-600">Turned repeated patterns into practical recommendations for review consistency and efficiency.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-lg border border-mist bg-white shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Laptop with analytical charts on screen"
+              class="h-48 w-full object-cover"
+            >
+            <div class="p-6">
+              <p class="text-xs font-bold uppercase text-accent">Support Analysis</p>
+              <h3 class="mt-3 text-lg font-bold text-executive">Customer Support Issue Analysis</h3>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Investigated common customer issues and tracked repeated troubleshooting patterns to improve support efficiency.
+              </p>
+              <dl class="mt-5 space-y-3 text-sm">
+                <div>
+                  <dt class="font-semibold text-executive">Tools</dt>
+                  <dd class="text-slate-600">Support workflows, issue notes, escalation logic</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-executive">Outcome</dt>
+                  <dd class="text-slate-600">Improved visibility into repeated support issues and helped prioritize clearer troubleshooting steps.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-lg border border-mist bg-white shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+              alt="Professional laptop workstation with organized documents"
+              class="h-48 w-full object-cover"
+            >
+            <div class="p-6">
+              <p class="text-xs font-bold uppercase text-accent">Research Analysis</p>
+              <h3 class="mt-3 text-lg font-bold text-executive">Sociology Research &amp; Pattern Analysis</h3>
+              <p class="mt-3 text-sm leading-6 text-slate-600">
+                Applied sociology research principles to analyze behavioral patterns, communication trends, and structured information.
+              </p>
+              <dl class="mt-5 space-y-3 text-sm">
+                <div>
+                  <dt class="font-semibold text-executive">Tools</dt>
+                  <dd class="text-slate-600">Research analysis, pattern recognition, documentation</dd>
+                </div>
+                <div>
+                  <dt class="font-semibold text-executive">Outcome</dt>
+                  <dd class="text-slate-600">Connected people-centered research habits with practical QA and support problem solving.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="bg-white py-20 lg:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase text-accent">Experience</p>
+          <h2 class="mt-4 text-3xl font-bold leading-tight text-executive sm:text-4xl">
+            Experience across customer support, quality assurance, and remote operations.
+          </h2>
+          <p class="mt-5 text-base leading-8 text-slate-700">
+            Experience supporting customers, reviewing work for accuracy, solving technical issues, and improving workflows in fast-paced remote environments.
+          </p>
+        </div>
+
+        <div class="relative space-y-10 timeline-line">
+          <article class="relative pl-10">
+            <span class="absolute left-0 top-1 flex h-5 w-5 items-center justify-center rounded bg-accent">
+              <span class="h-2 w-2 rounded bg-white"></span>
+            </span>
+            <div class="border-b border-mist pb-10">
+              <p class="text-sm font-bold uppercase text-accent">Current</p>
+              <h3 class="mt-2 text-xl font-bold text-executive">Freelance QA &amp; Data Support Specialist | Self-Employed (FIE)</h3>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-slate-700">
+                <li>Provide freelance QA, data review, and technical support services for remote clients and data-focused projects.</li>
+                <li>Manage end-to-end business operations, including financial reporting, tax compliance, and client contract management within the Estonian regulatory environment.</li>
+                <li>Execute detail-oriented data validation tasks, checking structured information for consistency, accuracy, and completeness.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="relative pl-10">
+            <span class="absolute left-0 top-1 flex h-5 w-5 items-center justify-center rounded bg-accent">
+              <span class="h-2 w-2 rounded bg-white"></span>
+            </span>
+            <div class="border-b border-mist pb-10">
+              <p class="text-sm font-bold uppercase text-slate-500">October 2024 - Present</p>
+              <h3 class="mt-2 text-xl font-bold text-executive">Quality Assurance Specialist | Invisible</h3>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-slate-700">
+                <li>Perform rigorous auditing of client documents and agent interactions to ensure strict adherence to accuracy and compliance requirements.</li>
+                <li>Monitor audit results and identify repeated process gaps, communicating findings to project leads to mitigate operational risks.</li>
+                <li>Optimize QA tools, including rubrics and templates, to increase review consistency and workflow efficiency.</li>
+                <li>Serve as the final quality gatekeeper for client-facing materials, supporting zero-error delivery.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="relative pl-10">
+            <span class="absolute left-0 top-1 flex h-5 w-5 items-center justify-center rounded bg-accent">
+              <span class="h-2 w-2 rounded bg-white"></span>
+            </span>
+            <div>
+              <p class="text-sm font-bold uppercase text-slate-500">May 2019 - July 2023</p>
+              <h3 class="mt-2 text-xl font-bold text-executive">Technical Support Specialist | OneSupport</h3>
+              <ul class="mt-5 space-y-3 text-sm leading-6 text-slate-700">
+                <li>Provided high-level technical troubleshooting via chat, email, and phone, maintaining a 95% customer satisfaction rating.</li>
+                <li>Diagnosed and resolved complex software issues, performing deep-dive investigations before escalating critical bugs to engineering teams.</li>
+                <li>Analyzed workflow patterns to recommend process improvements, directly boosting team efficiency and performance.</li>
+                <li>Facilitated onboarding and training for new team members, focusing on technical tool proficiency and service best practices.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="bg-executive py-20 text-white lg:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="max-w-3xl">
+          <p class="text-sm font-bold uppercase text-slate-300">Capabilities</p>
+          <h2 class="mt-4 text-3xl font-bold leading-tight sm:text-4xl">
+            A skill set designed for accuracy, clarity, and trust.
+          </h2>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-3">
+          <div class="border-t border-white/15 pt-6">
+            <h3 class="text-lg font-bold">Analytical</h3>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Data Accuracy</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Attention to Detail</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Pattern Recognition</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Problem Solving</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Research Analysis</span>
+            </div>
+          </div>
+
+          <div class="border-t border-white/15 pt-6">
+            <h3 class="text-lg font-bold">Technical</h3>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">SQL</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Excel</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">HTML/CSS</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Zendesk</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">SaaS Platforms</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Documentation Review</span>
+            </div>
+          </div>
+
+          <div class="border-t border-white/15 pt-6">
+            <h3 class="text-lg font-bold">Professional</h3>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Customer Support</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Escalation Handling</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Communication</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Cross-functional Collaboration</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Conflict Resolution</span>
+              <span class="rounded border border-white/15 bg-white/10 px-3 py-2 text-sm">Remote Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-white py-14">
+    <div class="mx-auto flex max-w-7xl flex-col gap-8 px-5 lg:flex-row lg:items-end lg:justify-between lg:px-8">
+      <div>
+        <p class="text-sm font-bold uppercase text-accent">Contact</p>
+        <h2 class="mt-3 text-2xl font-bold text-executive">Ashley Gordon</h2>
+        <p class="mt-3 max-w-xl text-sm leading-6 text-slate-600">
+          Available for quality assurance, technical support, customer operations, and data-focused roles.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-3 sm:flex-row">
+        <a href="mailto:codehabits@proton.me" class="inline-flex items-center justify-center rounded border border-accent bg-accent px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#284f9b]">
+          codehabits@proton.me
+        </a>
+        <a href="https://www.linkedin.com/in/ashley-gordon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-executive transition hover:border-accent hover:text-accent">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="mx-auto mt-10 flex max-w-7xl flex-col gap-2 border-t border-mist px-5 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <p>&copy; <span id="year"></span> Ashley Gordon. All rights reserved.</p>
+      <p>QA, support, and data-focused problem solving.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById('menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuOpenIcon = document.getElementById('menu-open-icon');
+    const menuCloseIcon = document.getElementById('menu-close-icon');
+    const header = document.getElementById('site-header');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuOpenIcon.classList.remove('hidden');
+      menuCloseIcon.classList.add('hidden');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation');
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuOpenIcon.classList.toggle('hidden', !isOpen);
+      menuCloseIcon.classList.toggle('hidden', isOpen);
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('shadow-header', window.scrollY > 4);
+    });
+
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`);
+        });
+      });
+    }, {
+      rootMargin: '-45% 0px -50% 0px',
+      threshold: 0
+    });
+
+    sections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+</html>
